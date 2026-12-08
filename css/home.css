@@ -1,0 +1,481 @@
+/* i want to reset my page*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    width: 100%;
+    height: 100px;
+    padding:0 20px;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+
+    
+}
+
+.logo{
+    color: white;
+    font-size: 28px;
+    
+    font-weight: bold;
+
+    
+    
+
+}
+
+.nav-link, ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    
+}
+
+li, a{
+    text-decoration: none;
+    list-style: none;
+    color: white;
+    font-size: 20px;
+
+
+}
+
+.btn{
+    background-color: red;
+    padding: 8px 25px;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    background-color: blue;
+    color: white;
+}
+
+a:hover{
+    text-decoration: underline;
+    
+}
+
+.hero{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.5)) , url(/images/resturant\ image.webp);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 700px;
+}
+
+.text{
+    text-align: center;
+    color: white;
+    
+}
+
+.text h1{
+    margin-bottom: 3rem;
+    font-size: 5rem;
+}
+
+p{
+    color: white;
+    font-size: 22px;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.book{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.book button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    background-color: red;
+    color: whitesmoke;
+}
+
+.book button:hover{
+    background-color: blue;
+    color: whitesmoke;
+}
+
+.food{
+    justify-content: center;
+    align-items: center;
+    
+    padding: 50px 20px;
+    min-height: 700px;
+    background: linear-gradient( to bottom, red, black);
+    
+
+    
+}
+
+img {
+    height: 400px;
+    width: 400px;
+    border-radius: 5px;
+}
+
+.dishes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.food h2{
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 30px;
+    color: whitesmoke;
+    font-weight: bold;
+}
+
+.food p{
+    text-align: center;
+    margin-top: 2rem;
+    color: whitesmoke;
+}
+
+.food button{
+    display: block;
+    margin: 20px auto;
+    padding: 12px 40px;
+    font-size: 20px;
+    color: black;
+    border: none;
+    border-radius: 5px;
+
+    
+}
+
+.food button:hover{
+    background-color: blue;
+    color: whitesmoke;
+}
+
+
+
+.footer {
+    background-color: black;
+    color: white;
+    padding: 50px 20px 20px;
+    border-top: 1px solid gray;
+    
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-box h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer-box h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.footer-box p {
+    font-size: 17px;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.footer-box ul {
+    display: block;
+}
+
+.footer-box li {
+    margin-bottom: 10px;
+}
+
+.footer-box a {
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-box a:hover {
+    color: red;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid gray;
+    margin-top: 40px;
+    padding-top: 20px;
+}
+
+.copyright p {
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.about{
+    background-color: #1a1a1a;
+    min-height: 700px;
+    width: 100%;
+    padding: 20px;
+    margin-top: 3rem;
+}
+
+.mega{
+    max-width: 600px;
+    line-height: 1.7;
+    color: #f5f5f5;
+    font-size: 20px;
+}
+
+.two{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+.about img{
+    width: 600px;
+    height: 600px;
+}
+
+.about h5{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+    color: #ef4444;
+}
+
+
+/* Hamburger menu */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    font-size: 30px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+
+    .nav-link {
+        display: none;
+    }
+
+    .nav-link.show {
+        display: block;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: black;
+        padding: 20px;
+    }
+
+    .nav-link.show ul {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+}
+
+
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+   ========================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+    .container {
+        height: 80px;
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+
+    /* HERO */
+    .hero {
+        min-height: 600px;
+        padding: 30px 20px;
+    }
+
+    .text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .hero p br {
+        display: none;
+    }
+
+    .book {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .book button {
+        width: 100%;
+        max-width: 280px;
+    }
+
+
+    /* FOOD SECTION */
+    .food {
+        padding: 50px 20px;
+    }
+
+    .food h2 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .dishes {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .box {
+        width: 100%;
+        text-align: center;
+    }
+
+    .box img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+
+    /* ABOUT SECTION */
+    .about {
+        padding: 50px 20px;
+    }
+
+    .two {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .two > div {
+        width: 100%;
+    }
+
+    .about img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .about h5 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .mega {
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.7;
+        text-align: left;
+    }
+
+
+    /* FOOTER */
+    .footer {
+        padding: 40px 20px;
+    }
+
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-box {
+        width: 100%;
+    }
+
+    .footer-box ul {
+        padding: 0;
+    }
+
+    .copyright p {
+        font-size: 14px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
